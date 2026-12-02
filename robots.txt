@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dileepgaganr.github.io/sitemap.xml

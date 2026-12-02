@@ -3,14 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moonframe</title>
-<link rel="stylesheet" href="style.css">
+<title>Moonframe: photo and video viewer for Mac</title>
+<meta name="description" content="Browse the photo and video folders already on your Mac, with nothing imported. Plays MKV and RAW, edits, finds duplicates and recovers deleted photos. Free to download.">
+<link rel="canonical" href="https://dileepgaganr.github.io/moonframe/">
+<meta name="theme-color" content="#2a211b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moonframe">
+<meta property="og:title" content="Moonframe: photo and video viewer for Mac">
+<meta property="og:description" content="See every photo in the folders you already have. Nothing is imported, copied or uploaded.">
+<meta property="og:url" content="https://dileepgaganr.github.io/moonframe/">
+<meta property="og:image" content="https://dileepgaganr.github.io/moonframe/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A mountain photo open in Moonframe on a Mac">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="home.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Moonframe",
+  "operatingSystem": "macOS 15 or later",
+  "applicationCategory": "MultimediaApplication",
+  "description": "A photo and video viewer for Mac that works with the folders you already have.",
+  "url": "https://dileepgaganr.github.io/moonframe/",
+  "downloadUrl": "https://apps.apple.com/app/id6823798656",
+  "image": "https://dileepgaganr.github.io/moonframe/icon.png",
+  "author": { "@type": "Person", "name": "Dileep Rajanna" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
 </head>
 <body>
-<main>
-  <header><img src="icon.png" alt=""><div><h1>Moonframe</h1><p class="muted">Photos and videos, lit by your memories. For Mac and iPad.</p></div></header>
-  <p>Moonframe browses the folders you already have. Nothing gets imported or copied. It plays MKV, WebM, AVI, MP4, MOV and more, edits like Photos, and finds duplicate photos so you can keep the best one. A vault encrypts private photos where they sit.</p>
-  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
-</main>
+
+<div class="room">
+  <div class="light" aria-hidden="true"></div>
+  <header class="bar">
+    <a class="brand" href="./"><img src="icon.png" width="36" height="36" alt="">Moonframe</a>
+    <nav aria-label="Main"><a href="#recovery">Recovery</a><a href="#price">Price</a><a href="support.html">Support</a></nav>
+  </header>
+
+  <main id="top" class="hero">
+    <h1>See every photo in the folders you already have</h1>
+    <div class="pitch">
+      <p>Moonframe is a photo and video viewer for Mac. Point it at a folder and start looking. Nothing is imported, copied or uploaded.</p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/id6823798656"><img src="img/mac-app-store.svg" width="200" height="51" alt="Download on the Mac App Store"></a>
+        <span>Free to download. Needs macOS&nbsp;15 and Apple silicon.</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <img id="shot" src="img/viewer.webp" width="1440" height="900" alt="A hiker in a mountain valley, open in the Moonframe viewer" fetchpriority="high">
+    </div>
+
+    <div class="strip" role="group" aria-label="Choose a screen">
+      <button type="button" aria-pressed="true" data-view="viewer" data-alt="A hiker in a mountain valley, open in the Moonframe viewer"
+        data-text="The window takes its light from the photo you’re looking at. Pick another one and this page does the same."><img src="img/viewer-thumb.webp" width="256" height="160" alt="">Viewer</button>
+      <button type="button" aria-pressed="false" data-view="library" data-alt="The Moonframe library, with photos grouped by month"
+        data-text="All your folders in one grid, by date. Ratings and favorites are saved as Finder tags, so they stay with your files."><img src="img/library-thumb.webp" width="256" height="160" alt="">Library</button>
+      <button type="button" aria-pressed="false" data-view="video" data-alt="An MKV video playing in Moonframe"
+        data-text="Plays MKV, WebM, AVI, WMV, MP4 and MOV without converting, with subtitles, audio tracks and speed control."><img src="img/video-thumb.webp" width="256" height="160" alt="">Video</button>
+      <button type="button" aria-pressed="false" data-view="editor" data-alt="The Moonframe editor, with light and color sliders"
+        data-text="Adjust light and color, crop, retouch, mark up or remove a background. You can go back to the original at any time."><img src="img/editor-thumb.webp" width="256" height="160" alt="">Editor</button>
+      <button type="button" aria-pressed="false" data-view="duplicates" data-alt="Two copies of the same photo side by side, with one marked Keep"
+        data-text="Finds exact copies and near matches, suggests which to keep, and moves the rest to the Trash when you say so."><img src="img/duplicates-thumb.webp" width="256" height="160" alt="">Duplicates</button>
+    </div>
+    <p id="caption" class="caption" aria-live="polite">The window takes its light from the photo you’re looking at. Pick another one and this page does the same.</p>
+  </main>
+</div>
+
+<section id="recovery" class="recovery">
+  <div class="wrap">
+    <div class="recovery-text">
+      <h2>Find photos you thought were gone</h2>
+      <p>Deleted pictures often leave copies behind in backups, app databases and caches. Recovery looks there and shows you what it finds. Scanning and previewing are free.</p>
+      <dl>
+        <div><dt>Folders, drives and disk images</dt><dd>Pictures and movies buried in other files, or hidden behind a misleading name</dd></div>
+        <div><dt>iPhone backups</dt><dd>Deleted iMessage attachments and previews of deleted photos, from unencrypted backups</dd></div>
+        <div><dt>Photos, Messages, WhatsApp and iCloud Drive</dt><dd>Recently deleted items and leftovers on your Mac</dd></div>
+        <div><dt>Broken videos</dt><dd>iPhone and GoPro clips that won’t open, rebuilt using a good clip from the same camera</dd></div>
+      </dl>
+      <p class="quiet">Recovery can’t bring back everything. If the space a file used has been erased or overwritten, it’s gone. Moonframe never changes the places it scans.</p>
+    </div>
+    <img src="img/recovery.webp" width="1178" height="860" loading="lazy" alt="Recovery results: pictures and a video rebuilt from an SD card, ready to save">
+  </div>
+</section>
+
+<section class="formats wrap">
+  <h2>It opens the file</h2>
+  <p>Even when the name has no extension, Moonframe checks what’s inside.</p>
+  <dl>
+    <div><dt>Photos</dt><dd>JPEG, HEIC, PNG, GIF, WebP, AVIF, JPEG XL, TIFF, PSD, BMP, OpenEXR</dd></div>
+    <div><dt>Camera RAW</dt><dd>DNG, CR2, CR3, NEF, ARW, RAF, ORF, RW2 and more</dd></div>
+    <div><dt>Video</dt><dd>MP4, MOV, MKV, WebM, AVI, WMV, FLV, MPEG-TS and more</dd></div>
+  </dl>
+</section>
+
+<section id="price" class="price wrap">
+  <h2>Free, with one thing to buy if you want it</h2>
+  <div class="plans">
+    <div>
+      <h3>Always free</h3>
+      <p>Browsing, viewing, video and editing. Scanning for duplicates and lost files. Opening and restoring anything in your vault.</p>
+    </div>
+    <div>
+      <h3>Moonframe Pro</h3>
+      <p>Adding files to the encrypted vault, cleaning up duplicates, and saving recovered files. All of it is open for your first month. After that it’s a one-time purchase, not a subscription.</p>
+    </div>
+  </div>
+</section>
+
+<section class="answers wrap">
+  <h2>Good to know</h2>
+  <details><summary>Does Moonframe upload my photos?</summary><p>No. Everything happens on your Mac. There are no accounts, ads or tracking, and Moonframe collects no data. It goes online only for Apple Maps and the App Store. The <a href="privacy.html">privacy policy</a> has the details.</p></details>
+  <details><summary>Will it move or rename my files?</summary><p>Not on its own. Your folders stay as they are unless you edit, rename, trash or lock something yourself.</p></details>
+  <details><summary>How does the vault work?</summary><p>It encrypts the photos and videos you choose with AES-256 and opens with Touch ID or a password. There is no password recovery, so keep the password somewhere safe.</p></details>
+  <details><summary>Can I make it my default photo viewer?</summary><p>Yes. Open Settings and choose Default App. Opening a photo from Finder then lets you browse the rest of its folder too.</p></details>
+  <details><summary>Does it run on Intel Macs, iPhone or iPad?</summary><p>Not today. Moonframe needs a Mac with Apple silicon and macOS 15 or later.</p></details>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="icon.png" width="72" height="72" alt="">
+    <p>Try it on one folder.</p>
+    <a class="badge" href="https://apps.apple.com/app/id6823798656"><img src="img/mac-app-store.svg" width="200" height="51" alt="Download on the Mac App Store"></a>
+    <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+    <small>Made by Dileep Rajanna. Apple, Mac, iPhone, iCloud and App Store are trademarks of Apple Inc. WhatsApp and GoPro belong to their owners.</small>
+  </div>
+</footer>
+
+<script>
+const shot = document.getElementById('shot'), caption = document.getElementById('caption');
+const light = document.querySelector('.light'), buttons = [...document.querySelectorAll('.strip button')];
+let latest = 0;
+async function show(button) {
+  const turn = ++latest, view = button.dataset.view;
+  buttons.forEach(b => b.setAttribute('aria-pressed', b === button));
+  const next = new Image(), glow = new Image();
+  next.src = `img/${view}.webp`; glow.src = `img/${view}-light.jpg`;
+  await Promise.allSettled([next.decode(), glow.decode()]);
+  if (turn !== latest) return;
+  shot.src = next.src; shot.alt = button.dataset.alt; caption.textContent = button.dataset.text;
+  const layer = document.createElement('i');
+  layer.style.backgroundImage = `url(${glow.src})`;
+  light.append(layer);
+  layer.getBoundingClientRect();
+  layer.classList.add('on');
+  setTimeout(() => { while (light.firstChild !== layer && layer.isConnected) light.firstChild.remove(); }, 1000);
+}
+buttons.forEach(b => b.addEventListener('click', () => show(b)));
+</script>
 </body>
 </html>
